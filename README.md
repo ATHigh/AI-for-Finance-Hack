@@ -1,2 +1,41 @@
-# AI-for-Finance-Hack
-This repository presents the development of an LLM-based assistant that uses the knowledge base to answer user questions in the business context of the bank's products and services.
+# 🤖 AI for Finance Hack 2025 — Финансовый ассистент на базе LLM
+
+Этот проект создан в рамках онлайн-хакатона **AI for Finance Hack 2025** и представляет собой решение по автоматической генерации точных и корректных ответов на финансовые вопросы пользователей, используя **LLM + базу знаний**.
+
+## 🎯 Цель
+Разработать ассистента, способного отвечать на вопросы клиентов банков, опираясь на предоставленные документы и публичные финансовые материалы.
+
+## ⚙️ Технологический стек
+- Python 3.12+
+- Large Language Models (API)
+- Retrieval-Augmented Generation (RAG)
+- Обработка Markdown-документов
+
+## 🏗️ Что делает решение
+- Обрабатывает статьи из базы знаний (`train_data.csv`)
+- Извлекает релевантный контекст
+- Передаёт его в LLM через API
+- Генерирует ответы на вопросы пользователей
+- Оценивает качество и выбирает наилучшие варианты
+
+## 📦 Данные в репозитории
+- `train_data.csv` — 350 статей на финансовые темы  
+- `questions.csv` — список вопросов для генерации ответов  
+- `baseline.py` — базовое стартовое решение  
+- `requirements.txt` — список зависимостей
+
+## ✅ Результат работы
+Проект формирует:
+1) Рабочий пайплайн генерации корректных ответов  
+2) CSV-файл с ответами на вопросы из `questions.csv`
+
+## 🔒 Ограничения окружения
+Решение запускается на сервере:
+- Intel Cascade Lake, 16 vCPU
+- 32 GB RAM
+- 200 GB HDD
+
+## ▶️ Запуск
+```bash
+pip install -r requirements.txt
+python baseline.py
